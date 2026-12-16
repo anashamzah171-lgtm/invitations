@@ -6,10 +6,11 @@ METHOD:PUBLISH
 X-WR-TIMEZONE:Asia/Riyadh
 BEGIN:VEVENT
 UID:Azx95NfxGicV-20270101@wedding-invitation
-DTSTAMP:20261215T005440Z
+DTSTAMP:20261216T043811Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
-SUMMARY:حفل زفاف — دعوة من أبو هاشم
+SUMMARY:حفل زفاف — دعوة من يوسف امتياز أحمد ح
+ افظ
 LOCATION:قاعة ست الحبايب
 GEO:24.4302946;39.5668819
 DESCRIPTION:يوم الجمعة ٢٣ رجب ١٤٤٨ هـ — Friday\, 1 Ja
